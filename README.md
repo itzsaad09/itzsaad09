@@ -4,7 +4,7 @@
 </div>
 
 # 💫 About Me:
-🔭 I’m currently working on a cross-platform mobile app using Flutter, a web application with the MERN stack (MongoDB, Express, React, Node.js), and Unity development projects.<br>👯 I’m looking to collaborate on projects that involve web development, like building e-commerce platforms, social media clones, or useful utility apps.<br>🤝 I’m looking for help with optimizing Flutter app performance for native-like speed.<br>🌱 I’m currently learning how to integrate native device features (like camera and GPS) into Flutter applications.<br>💬 Ask me about anything related to React hooks, Redux toolkits, Unity, or debugging 8086 assembly code.<br>⚡ Fun fact: The word "computer" was first used in 1613 to describe a person who performed calculations, i.e., a human computer.
+🔭 I’m currently working on a cross-platform mobile app using Flutter, a web application with the MERN stack (MongoDB, Express, React, Node.js), and Unity development projects.<br>👯 I’m looking to collaborate on projects that involve web development, like building e-commerce platforms, social media clones, or useful utility apps.<br>🤝 I’m looking for help with optimizing Flutter app performance for native-like speed.<br>🌱 I’m currently learning Unity computer vision concepts and building interactive vision-based experiences.<br>💬 Ask me about anything related to React hooks, Redux toolkits, Unity, or debugging 8086 assembly code.<br>⚡ Fun fact: The word "computer" was first used in 1613 to describe a person who performed calculations, i.e., a human computer.
 
 
 ## 🌐 Socials:
